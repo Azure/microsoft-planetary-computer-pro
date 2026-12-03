@@ -1,0 +1,16 @@
+﻿# Tested with CPython 3.12 x64 (on Windows ARM64 via emulation). See README "Setup".
+azure-identity==1.27.0
+azure-storage-blob==12.31.1
+fastapi==0.162.4
+geopandas==1.2.0
+numpy==2.5.4
+pandas==3.1.1
+planetary-computer==1.0.0
+pyarrow==26.0.1
+pystac-client==0.9.1
+rasterio==1.5.2
+rasterstats==0.21.0
+requests==2.34.2
+scipy==1.18.1
+shapely==2.2.0
+uvicorn==0.54.0

@@ -1,0 +1,62 @@
+[
+ {
+  "name": "NAIP aerial imagery (USDA)",
+  "part": "Main demo – AI Workflow",
+  "role": "Input imagery",
+  "used_for": "The before/after map (swipe) and the images the AI models analyse: Lund Hill Solar on 9 July 2021 (farmland, before construction) and 13 July 2023 (the 150 MW plant).",
+  "provider": "USDA Farm Production and Conservation, via Microsoft Planetary Computer (`naip`)",
+  "details": "0.6 m, 4 bands (red, green, blue, near-infrared). 8 images copied into the GeoCatalog collection wa-energy-naip-lund-hill (3.1 GB).",
+  "license": "Public domain",
+  "url": "https://planetarycomputer.microsoft.com/dataset/naip"
+ },
+ {
+  "name": "MARS Automated Feature Extraction (Microsoft)",
+  "part": "Main demo – AI Workflow",
+  "role": "AI model",
+  "used_for": "Maps buildings and roads on the 2021 and 2023 NAIP images, to show what the plant added (access tracks, plant buildings). Results in tab AI detections.",
+  "provider": "Microsoft, deployed from Microsoft Foundry (managed online endpoint, Entra ID authentication)",
+  "details": "microsoft/mars-map-autoregressive, categories Building and Road. Results in wa-energy-lund-hill-mars (57 items, 0.21 GB).",
+  "license": "Microsoft Foundry model terms",
+  "url": "https://ai.azure.com/catalog/models/mars-map-autoregressive"
+ },
+ {
+  "name": "EO-OS Object Detection (Microsoft)",
+  "part": "Main demo – AI Workflow",
+  "role": "AI model",
+  "used_for": "Detects objects on the 2021 and 2023 NAIP images. The new panel arrays come back as 'trainstation' and 'stadium' (no solar class). Results in tab AI detections.",
+  "provider": "Microsoft, deployed from Microsoft Foundry (managed online endpoint, Entra ID authentication)",
+  "details": "microsoft/eo-os-object-detection, confidence threshold 0.5. Results in wa-energy-lund-hill-eo-os (44 items, 0.17 GB).",
+  "license": "Microsoft Foundry model terms",
+  "url": "https://ai.azure.com/catalog/models/eo-os-object-detection"
+ },
+ {
+  "name": "Sentinel-2 L2A (Copernicus, ESA)",
+  "part": "Vegetation management tab",
+  "role": "Satellite time series",
+  "used_for": "GeoStats computes how green the vegetation is inside Lund Hill Solar and in its surrounding area (300–1,000 m), for each Sentinel-2 scene 2020–2026. Not used by the AI models or the before/after map.",
+  "provider": "European Space Agency / Copernicus programme, via Microsoft Planetary Computer (`sentinel-2-l2a`)",
+  "details": "10 m. 56 scenes (tiles 10TGR and 10TGS, April to October), bands B02, B04, B08, B11, SCL. Copied into wa-energy-sentinel2 (49 GB).",
+  "license": "Copernicus Sentinel data terms (free, with attribution)",
+  "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+ },
+ {
+  "name": "OpenStreetMap – power grid and solar plants",
+  "part": "Context",
+  "role": "Reference vectors",
+  "used_for": "The Lund Hill Solar outline (area analysed by AI Workflow, vegetation zones) and, for context on the map, power lines and wind turbines. Not stored in the GeoCatalog.",
+  "provider": "© OpenStreetMap contributors, via the Overpass API",
+  "details": "power=plant with plant:source=solar, power=line (≥ 69 kV), generator:source=wind",
+  "license": "ODbL 1.0",
+  "url": "https://www.openstreetmap.org/copyright"
+ },
+ {
+  "name": "Basemaps",
+  "part": "Context",
+  "role": "Background map",
+  "used_for": "Map background only (OpenStreetMap or Esri World Imagery, selectable in Layers).",
+  "provider": "OpenStreetMap contributors; Esri",
+  "details": "Tile services, loaded directly by the browser",
+  "license": "ODbL; Esri terms of use",
+  "url": "https://www.openstreetmap.org/copyright"
+ }
+]
