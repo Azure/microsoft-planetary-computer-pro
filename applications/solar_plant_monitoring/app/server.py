@@ -5,6 +5,7 @@ token server-side so that no token or SAS key ever reaches the browser.
 
 Run:  .venv\\Scripts\\python app\\server.py   ->  http://localhost:8001
 """
+import logging
 import sys
 import time
 from pathlib import Path
@@ -123,8 +124,9 @@ def api_evidence():
         return out
     try:
         return cached("evidence", 300, load)
-    except Exception as e:  # keep the app usable if the catalog is unreachable
-        return JSONResponse({"error": str(e)[:300]}, status_code=503)
+    except Exception:  # keep the app usable if the catalog is unreachable; details stay in the server log
+        logging.getLogger("uvicorn.error").exception("GeoCatalog evidence check failed")
+        return JSONResponse({"error": "GeoCatalog unavailable. Check 'az login' and the server log."}, status_code=503)
 
 
 if __name__ == "__main__":
