@@ -1,0 +1,711 @@
+{
+ "series": {
+  "lund-hill": {
+   "name": "Lund Hill Solar",
+   "mw": 150,
+   "online": "2022-10",
+   "points": [
+    {
+     "date": "2020-05-07",
+     "item": "S2A_MSIL2A_20200507T185921_R013_T10TGR_20200920T212358",
+     "ndvi_plant": 0.2707,
+     "ndvi_control": 0.2807,
+     "bsi_plant": 0.2133,
+     "bsi_control": 0.2066
+    },
+    {
+     "date": "2020-07-18",
+     "item": "S2B_MSIL2A_20200718T184919_R113_T10TGR_20200816T163037",
+     "ndvi_plant": 0.162,
+     "ndvi_control": 0.185,
+     "bsi_plant": 0.2583,
+     "bsi_control": 0.2459
+    },
+    {
+     "date": "2020-09-29",
+     "item": "S2B_MSIL2A_20200929T190109_R013_T10TGR_20201001T084104",
+     "ndvi_plant": 0.1639,
+     "ndvi_control": 0.1872,
+     "bsi_plant": 0.2688,
+     "bsi_control": 0.2561
+    },
+    {
+     "date": "2020-10-29",
+     "item": "S2B_MSIL2A_20201029T190519_R013_T10TGR_20201101T092817",
+     "ndvi_plant": 0.1973,
+     "ndvi_control": 0.2337,
+     "bsi_plant": 0.2518,
+     "bsi_control": 0.2356
+    },
+    {
+     "date": "2021-05-17",
+     "item": "S2B_MSIL2A_20210517T185919_R013_T10TGR_20210520T070253",
+     "ndvi_plant": 0.2725,
+     "ndvi_control": 0.3219,
+     "bsi_plant": 0.1798,
+     "bsi_control": 0.1799
+    },
+    {
+     "date": "2021-07-23",
+     "item": "S2B_MSIL2A_20210723T184919_R113_T10TGR_20210724T055754",
+     "ndvi_plant": 0.151,
+     "ndvi_control": 0.1852,
+     "bsi_plant": 0.2229,
+     "bsi_control": 0.2259
+    },
+    {
+     "date": "2021-09-24",
+     "item": "S2B_MSIL2A_20210924T190029_R013_T10TGR_20210925T140442",
+     "ndvi_plant": 0.1303,
+     "ndvi_control": 0.1807,
+     "bsi_plant": 0.2512,
+     "bsi_control": 0.2572
+    },
+    {
+     "date": "2021-10-01",
+     "item": "S2B_MSIL2A_20211001T185119_R113_T10TGR_20211002T150721",
+     "ndvi_plant": 0.1443,
+     "ndvi_control": 0.1856,
+     "bsi_plant": 0.2273,
+     "bsi_control": 0.2283
+    },
+    {
+     "date": "2022-04-02",
+     "item": "S2B_MSIL2A_20220402T185929_R013_T10TGR_20240604T020545",
+     "ndvi_plant": 0.3064,
+     "ndvi_control": 0.4159,
+     "bsi_plant": 0.1549,
+     "bsi_control": 0.1191
+    },
+    {
+     "date": "2022-07-11",
+     "item": "S2B_MSIL2A_20220711T185919_R013_T10TGR_20220713T123335",
+     "ndvi_plant": 0.221,
+     "ndvi_control": 0.288,
+     "bsi_plant": 0.2033,
+     "bsi_control": 0.1936
+    },
+    {
+     "date": "2022-08-07",
+     "item": "S2B_MSIL2A_20220807T184919_R113_T10TGR_20240718T101433",
+     "ndvi_plant": 0.1719,
+     "ndvi_control": 0.2096,
+     "bsi_plant": 0.2099,
+     "bsi_control": 0.2019
+    },
+    {
+     "date": "2022-10-19",
+     "item": "S2B_MSIL2A_20221019T190419_R013_T10TGR_20221020T063938",
+     "ndvi_plant": 0.1496,
+     "ndvi_control": 0.188,
+     "bsi_plant": 0.2135,
+     "bsi_control": 0.2016
+    },
+    {
+     "date": "2023-05-29",
+     "item": "S2A_MSIL2A_20230529T184921_R113_T10TGR_20240912T002230",
+     "ndvi_plant": 0.3419,
+     "ndvi_control": 0.3234,
+     "bsi_plant": 0.1485,
+     "bsi_control": 0.168
+    },
+    {
+     "date": "2023-07-11",
+     "item": "S2A_MSIL2A_20230711T185921_R013_T10TGR_20230712T022055",
+     "ndvi_plant": 0.2302,
+     "ndvi_control": 0.2427,
+     "bsi_plant": 0.2202,
+     "bsi_control": 0.2159
+    },
+    {
+     "date": "2023-08-10",
+     "item": "S2A_MSIL2A_20230810T185921_R013_T10TGR_20241026T031807",
+     "ndvi_plant": 0.1722,
+     "ndvi_control": 0.1936,
+     "bsi_plant": 0.2414,
+     "bsi_control": 0.2527
+    },
+    {
+     "date": "2023-10-29",
+     "item": "S2A_MSIL2A_20231029T190511_R013_T10TGR_20231030T011446",
+     "ndvi_plant": 0.217,
+     "ndvi_control": 0.2317,
+     "bsi_plant": 0.2305,
+     "bsi_control": 0.2363
+    },
+    {
+     "date": "2024-05-16",
+     "item": "S2A_MSIL2A_20240516T185921_R013_T10TGR_20240517T174225",
+     "ndvi_plant": 0.2776,
+     "ndvi_control": 0.3944,
+     "bsi_plant": 0.2287,
+     "bsi_control": 0.1299
+    },
+    {
+     "date": "2024-07-05",
+     "item": "S2A_MSIL2A_20240705T185921_R013_T10TGR_20240706T050420",
+     "ndvi_plant": 0.2201,
+     "ndvi_control": 0.2526,
+     "bsi_plant": 0.2376,
+     "bsi_control": 0.2
+    },
+    {
+     "date": "2024-08-04",
+     "item": "S2A_MSIL2A_20240804T185921_R013_T10TGR_20240805T014651",
+     "ndvi_plant": 0.1856,
+     "ndvi_control": 0.1805,
+     "bsi_plant": 0.2512,
+     "bsi_control": 0.2568
+    },
+    {
+     "date": "2024-10-05",
+     "item": "S2B_MSIL2A_20241005T185139_R113_T10TGR_20241005T225935",
+     "ndvi_plant": 0.1831,
+     "ndvi_control": 0.1881,
+     "bsi_plant": 0.2517,
+     "bsi_control": 0.2621
+    },
+    {
+     "date": "2025-05-30",
+     "item": "S2A_MSIL2A_20250530T185831_R113_T10TGR_20250530T220236",
+     "ndvi_plant": 0.3278,
+     "ndvi_control": 0.3337,
+     "bsi_plant": 0.1681,
+     "bsi_control": 0.1613
+    },
+    {
+     "date": "2025-07-25",
+     "item": "S2B_MSIL2A_20250725T185919_R013_T10TGR_20250725T212526",
+     "ndvi_plant": 0.1992,
+     "ndvi_control": 0.2238,
+     "bsi_plant": 0.2397,
+     "bsi_control": 0.2231
+    },
+    {
+     "date": "2025-09-23",
+     "item": "S2B_MSIL2A_20250923T190019_R013_T10TGR_20250923T225749",
+     "ndvi_plant": 0.1791,
+     "ndvi_control": 0.1934,
+     "bsi_plant": 0.2246,
+     "bsi_control": 0.211
+    },
+    {
+     "date": "2025-10-08",
+     "item": "S2C_MSIL2A_20251008T190321_R013_T10TGR_20251009T012314",
+     "ndvi_plant": 0.1688,
+     "ndvi_control": 0.1823,
+     "bsi_plant": 0.2434,
+     "bsi_control": 0.2344
+    },
+    {
+     "date": "2026-04-06",
+     "item": "S2C_MSIL2A_20260406T185911_R013_T10TGR_20260407T003455",
+     "ndvi_plant": 0.4599,
+     "ndvi_control": 0.5092,
+     "bsi_plant": 0.1424,
+     "bsi_control": 0.078
+    },
+    {
+     "date": "2026-06-17",
+     "item": "S2B_MSIL2A_20260617T184919_R113_T10TGR_20260617T223902",
+     "ndvi_plant": 0.2035,
+     "ndvi_control": 0.2594,
+     "bsi_plant": 0.2095,
+     "bsi_control": 0.1895
+    },
+    {
+     "date": "2026-08-31",
+     "item": "S2C_MSIL2A_20260831T184921_R113_T10TGR_20260901T001409",
+     "ndvi_plant": 0.1471,
+     "ndvi_control": 0.1787,
+     "bsi_plant": 0.2275,
+     "bsi_control": 0.2259
+    },
+    {
+     "date": "2026-10-15",
+     "item": "S2A_MSIL2A_20261015T190821_R013_T10TGR_20261015T233603",
+     "ndvi_plant": 0.1532,
+     "ndvi_control": 0.1768,
+     "bsi_plant": 0.2254,
+     "bsi_control": 0.2211
+    }
+   ]
+  },
+  "goose-prairie": {
+   "name": "Goose Prairie Solar",
+   "mw": 80,
+   "online": "2024-12",
+   "points": [
+    {
+     "date": "2020-04-17",
+     "item": "S2A_MSIL2A_20200417T185921_R013_T10TGS_20200923T214135",
+     "ndvi_plant": 0.3354,
+     "ndvi_control": 0.3704,
+     "bsi_plant": 0.2302,
+     "bsi_control": 0.0412
+    },
+    {
+     "date": "2020-07-06",
+     "item": "S2A_MSIL2A_20200706T185921_R013_T10TGS_20200825T103352",
+     "ndvi_plant": 0.1486,
+     "ndvi_control": 0.3895,
+     "bsi_plant": 0.3155,
+     "bsi_control": 0.0263
+    },
+    {
+     "date": "2020-09-09",
+     "item": "S2B_MSIL2A_20200909T185929_R013_T10TGS_20200911T225314",
+     "ndvi_plant": 0.1426,
+     "ndvi_control": 0.3669,
+     "bsi_plant": 0.2861,
+     "bsi_control": 0.0301
+    },
+    {
+     "date": "2020-10-04",
+     "item": "S2A_MSIL2A_20201004T190241_R013_T10TGS_20201005T211340",
+     "ndvi_plant": 0.1698,
+     "ndvi_control": 0.2823,
+     "bsi_plant": 0.3265,
+     "bsi_control": 0.1384
+    },
+    {
+     "date": "2021-05-17",
+     "item": "S2B_MSIL2A_20210517T185919_R013_T10TGS_20210520T053451",
+     "ndvi_plant": 0.2152,
+     "ndvi_control": 0.4139,
+     "bsi_plant": 0.2637,
+     "bsi_control": -0.0113
+    },
+    {
+     "date": "2021-07-06",
+     "item": "S2B_MSIL2A_20210706T185919_R013_T10TGS_20210707T093847",
+     "ndvi_plant": 0.1556,
+     "ndvi_control": 0.3769,
+     "bsi_plant": 0.2683,
+     "bsi_control": 0.0216
+    },
+    {
+     "date": "2021-09-24",
+     "item": "S2B_MSIL2A_20210924T190029_R013_T10TGS_20210925T173822",
+     "ndvi_plant": 0.1399,
+     "ndvi_control": 0.3432,
+     "bsi_plant": 0.2848,
+     "bsi_control": 0.0822
+    },
+    {
+     "date": "2021-10-01",
+     "item": "S2B_MSIL2A_20211001T185119_R113_T10TGS_20211002T141646",
+     "ndvi_plant": 0.1604,
+     "ndvi_control": 0.3214,
+     "bsi_plant": 0.2835,
+     "bsi_control": 0.1087
+    },
+    {
+     "date": "2022-05-17",
+     "item": "S2A_MSIL2A_20220517T185921_R013_T10TGS_20220519T192307",
+     "ndvi_plant": 0.4876,
+     "ndvi_control": 0.4818,
+     "bsi_plant": 0.0391,
+     "bsi_control": -0.0653
+    },
+    {
+     "date": "2022-07-11",
+     "item": "S2B_MSIL2A_20220711T185919_R013_T10TGS_20220713T114554",
+     "ndvi_plant": 0.178,
+     "ndvi_control": 0.4348,
+     "bsi_plant": 0.2923,
+     "bsi_control": -0.0081
+    },
+    {
+     "date": "2022-09-04",
+     "item": "S2A_MSIL2A_20220904T185931_R013_T10TGS_20220905T060325",
+     "ndvi_plant": 0.1624,
+     "ndvi_control": 0.4295,
+     "bsi_plant": 0.2794,
+     "bsi_control": 0.0002
+    },
+    {
+     "date": "2022-10-19",
+     "item": "S2B_MSIL2A_20221019T190419_R013_T10TGS_20221020T072932",
+     "ndvi_plant": 0.1767,
+     "ndvi_control": 0.278,
+     "bsi_plant": 0.2615,
+     "bsi_control": 0.127
+    },
+    {
+     "date": "2023-05-29",
+     "item": "S2A_MSIL2A_20230529T184921_R113_T10TGS_20240912T002230",
+     "ndvi_plant": 0.2611,
+     "ndvi_control": 0.4909,
+     "bsi_plant": 0.2019,
+     "bsi_control": -0.0623
+    },
+    {
+     "date": "2023-06-03",
+     "item": "S2B_MSIL2A_20230603T184919_R113_T10TGS_20230604T003535",
+     "ndvi_plant": 0.2362,
+     "ndvi_control": 0.4667,
+     "bsi_plant": 0.2007,
+     "bsi_control": -0.0522
+    },
+    {
+     "date": "2023-08-15",
+     "item": "S2B_MSIL2A_20230815T185919_R013_T10TGS_20230816T011552",
+     "ndvi_plant": 0.135,
+     "ndvi_control": 0.4322,
+     "bsi_plant": 0.2758,
+     "bsi_control": -0.0282
+    },
+    {
+     "date": "2023-10-06",
+     "item": "S2A_MSIL2A_20231006T185241_R113_T10TGS_20231007T022436",
+     "ndvi_plant": 0.1367,
+     "ndvi_control": 0.2948,
+     "bsi_plant": 0.2791,
+     "bsi_control": 0.1455
+    },
+    {
+     "date": "2024-05-11",
+     "item": "S2B_MSIL2A_20240511T185919_R013_T10TGS_20240515T140622",
+     "ndvi_plant": 0.2839,
+     "ndvi_control": 0.4902,
+     "bsi_plant": 0.1456,
+     "bsi_control": -0.0765
+    },
+    {
+     "date": "2024-07-07",
+     "item": "S2B_MSIL2A_20240707T184919_R113_T10TGS_20240707T234511",
+     "ndvi_plant": 0.1918,
+     "ndvi_control": 0.393,
+     "bsi_plant": 0.1659,
+     "bsi_control": 0.0088
+    },
+    {
+     "date": "2024-08-01",
+     "item": "S2A_MSIL2A_20240801T184921_R113_T10TGS_20240802T020250",
+     "ndvi_plant": 0.1823,
+     "ndvi_control": 0.3801,
+     "bsi_plant": 0.1823,
+     "bsi_control": 0.0356
+    },
+    {
+     "date": "2024-10-05",
+     "item": "S2B_MSIL2A_20241005T185139_R113_T10TGS_20241005T225935",
+     "ndvi_plant": 0.1528,
+     "ndvi_control": 0.268,
+     "bsi_plant": 0.2524,
+     "bsi_control": 0.131
+    },
+    {
+     "date": "2025-05-30",
+     "item": "S2A_MSIL2A_20250530T185831_R113_T10TGS_20250530T220236",
+     "ndvi_plant": 0.2745,
+     "ndvi_control": 0.4369,
+     "bsi_plant": 0.1938,
+     "bsi_control": -0.026
+    },
+    {
+     "date": "2025-07-25",
+     "item": "S2B_MSIL2A_20250725T185919_R013_T10TGS_20250725T212526",
+     "ndvi_plant": 0.1891,
+     "ndvi_control": 0.3799,
+     "bsi_plant": 0.2277,
+     "bsi_control": 0.0183
+    },
+    {
+     "date": "2025-09-20",
+     "item": "S2B_MSIL2A_20250920T184959_R113_T10TGS_20250920T224559",
+     "ndvi_plant": 0.2033,
+     "ndvi_control": 0.3242,
+     "bsi_plant": 0.2265,
+     "bsi_control": 0.0688
+    },
+    {
+     "date": "2025-10-15",
+     "item": "S2C_MSIL2A_20251015T185401_R113_T10TGS_20251015T221616",
+     "ndvi_plant": 0.2052,
+     "ndvi_control": 0.3198,
+     "bsi_plant": 0.2773,
+     "bsi_control": 0.1222
+    },
+    {
+     "date": "2026-05-03",
+     "item": "S2C_MSIL2A_20260503T184921_R113_T10TGS_20260503T223413",
+     "ndvi_plant": 0.3678,
+     "ndvi_control": 0.501,
+     "bsi_plant": 0.2149,
+     "bsi_control": -0.0678
+    },
+    {
+     "date": "2026-07-30",
+     "item": "S2B_MSIL2A_20260730T185919_R013_T10TGS_20260730T224433",
+     "ndvi_plant": 0.1251,
+     "ndvi_control": 0.4134,
+     "bsi_plant": 0.3003,
+     "bsi_control": -0.001
+    },
+    {
+     "date": "2026-09-20",
+     "item": "S2C_MSIL2A_20260920T185051_R113_T10TGS_20260920T231911",
+     "ndvi_plant": 0.2876,
+     "ndvi_control": 0.4111,
+     "bsi_plant": 0.282,
+     "bsi_control": 0.058
+    },
+    {
+     "date": "2026-10-03",
+     "item": "S2C_MSIL2A_20261003T190231_R013_T10TGS_20261003T215448",
+     "ndvi_plant": 0.373,
+     "ndvi_control": 0.3559,
+     "bsi_plant": 0.2649,
+     "bsi_control": 0.1194
+    }
+   ]
+  },
+  "ostrea": {
+   "name": "Ostrea Solar",
+   "mw": 80,
+   "online": "2026-09",
+   "points": [
+    {
+     "date": "2020-04-17",
+     "item": "S2A_MSIL2A_20200417T185921_R013_T10TGS_20200923T214135",
+     "ndvi_plant": 0.2683,
+     "ndvi_control": 0.2904,
+     "bsi_plant": 0.198,
+     "bsi_control": 0.1966
+    },
+    {
+     "date": "2020-07-06",
+     "item": "S2A_MSIL2A_20200706T185921_R013_T10TGS_20200825T103352",
+     "ndvi_plant": 0.1199,
+     "ndvi_control": 0.1287,
+     "bsi_plant": 0.2473,
+     "bsi_control": 0.2473
+    },
+    {
+     "date": "2020-09-09",
+     "item": "S2B_MSIL2A_20200909T185929_R013_T10TGS_20200911T225314",
+     "ndvi_plant": 0.1238,
+     "ndvi_control": 0.1398,
+     "bsi_plant": 0.2412,
+     "bsi_control": 0.2354
+    },
+    {
+     "date": "2020-10-04",
+     "item": "S2A_MSIL2A_20201004T190241_R013_T10TGS_20201005T211340",
+     "ndvi_plant": 0.1284,
+     "ndvi_control": 0.1447,
+     "bsi_plant": 0.2474,
+     "bsi_control": 0.2447
+    },
+    {
+     "date": "2021-05-17",
+     "item": "S2B_MSIL2A_20210517T185919_R013_T10TGS_20210520T053451",
+     "ndvi_plant": 0.1843,
+     "ndvi_control": 0.2066,
+     "bsi_plant": 0.2339,
+     "bsi_control": 0.2265
+    },
+    {
+     "date": "2021-07-06",
+     "item": "S2B_MSIL2A_20210706T185919_R013_T10TGS_20210707T093847",
+     "ndvi_plant": 0.137,
+     "ndvi_control": 0.1523,
+     "bsi_plant": 0.2314,
+     "bsi_control": 0.23
+    },
+    {
+     "date": "2021-09-24",
+     "item": "S2B_MSIL2A_20210924T190029_R013_T10TGS_20210925T173822",
+     "ndvi_plant": 0.129,
+     "ndvi_control": 0.1505,
+     "bsi_plant": 0.2284,
+     "bsi_control": 0.2227
+    },
+    {
+     "date": "2021-10-01",
+     "item": "S2B_MSIL2A_20211001T185119_R113_T10TGS_20211002T141646",
+     "ndvi_plant": 0.151,
+     "ndvi_control": 0.1705,
+     "bsi_plant": 0.2174,
+     "bsi_control": 0.2128
+    },
+    {
+     "date": "2022-05-17",
+     "item": "S2A_MSIL2A_20220517T185921_R013_T10TGS_20220519T192307",
+     "ndvi_plant": 0.3716,
+     "ndvi_control": 0.4211,
+     "bsi_plant": 0.1118,
+     "bsi_control": 0.0714
+    },
+    {
+     "date": "2022-07-11",
+     "item": "S2B_MSIL2A_20220711T185919_R013_T10TGS_20220713T114554",
+     "ndvi_plant": 0.1715,
+     "ndvi_control": 0.1795,
+     "bsi_plant": 0.2346,
+     "bsi_control": 0.2342
+    },
+    {
+     "date": "2022-09-04",
+     "item": "S2A_MSIL2A_20220904T185931_R013_T10TGS_20220905T060325",
+     "ndvi_plant": 0.1559,
+     "ndvi_control": 0.1505,
+     "bsi_plant": 0.2152,
+     "bsi_control": 0.2242
+    },
+    {
+     "date": "2022-10-19",
+     "item": "S2B_MSIL2A_20221019T190419_R013_T10TGS_20221020T072932",
+     "ndvi_plant": 0.146,
+     "ndvi_control": 0.1445,
+     "bsi_plant": 0.1986,
+     "bsi_control": 0.2047
+    },
+    {
+     "date": "2023-05-29",
+     "item": "S2A_MSIL2A_20230529T184921_R113_T10TGS_20240912T002230",
+     "ndvi_plant": 0.1735,
+     "ndvi_control": 0.1859,
+     "bsi_plant": 0.222,
+     "bsi_control": 0.2169
+    },
+    {
+     "date": "2023-06-03",
+     "item": "S2B_MSIL2A_20230603T184919_R113_T10TGS_20230604T003535",
+     "ndvi_plant": 0.1661,
+     "ndvi_control": 0.1792,
+     "bsi_plant": 0.2126,
+     "bsi_control": 0.2092
+    },
+    {
+     "date": "2023-08-15",
+     "item": "S2B_MSIL2A_20230815T185919_R013_T10TGS_20230816T011552",
+     "ndvi_plant": 0.1177,
+     "ndvi_control": 0.1227,
+     "bsi_plant": 0.2451,
+     "bsi_control": 0.2538
+    },
+    {
+     "date": "2023-10-06",
+     "item": "S2A_MSIL2A_20231006T185241_R113_T10TGS_20231007T022436",
+     "ndvi_plant": 0.1199,
+     "ndvi_control": 0.1266,
+     "bsi_plant": 0.2527,
+     "bsi_control": 0.2644
+    },
+    {
+     "date": "2024-05-11",
+     "item": "S2B_MSIL2A_20240511T185919_R013_T10TGS_20240515T140622",
+     "ndvi_plant": 0.337,
+     "ndvi_control": 0.351,
+     "bsi_plant": 0.1414,
+     "bsi_control": 0.1418
+    },
+    {
+     "date": "2024-07-07",
+     "item": "S2B_MSIL2A_20240707T184919_R113_T10TGS_20240707T234511",
+     "ndvi_plant": 0.1843,
+     "ndvi_control": 0.1839,
+     "bsi_plant": 0.2107,
+     "bsi_control": 0.2219
+    },
+    {
+     "date": "2024-08-01",
+     "item": "S2A_MSIL2A_20240801T184921_R113_T10TGS_20240802T020250",
+     "ndvi_plant": 0.1624,
+     "ndvi_control": 0.1621,
+     "bsi_plant": 0.227,
+     "bsi_control": 0.2429
+    },
+    {
+     "date": "2024-10-05",
+     "item": "S2B_MSIL2A_20241005T185139_R113_T10TGS_20241005T225935",
+     "ndvi_plant": 0.1712,
+     "ndvi_control": 0.1736,
+     "bsi_plant": 0.2135,
+     "bsi_control": 0.2274
+    },
+    {
+     "date": "2025-05-30",
+     "item": "S2A_MSIL2A_20250530T185831_R113_T10TGS_20250530T220236",
+     "ndvi_plant": 0.202,
+     "ndvi_control": 0.2151,
+     "bsi_plant": 0.204,
+     "bsi_control": 0.2228
+    },
+    {
+     "date": "2025-07-25",
+     "item": "S2B_MSIL2A_20250725T185919_R013_T10TGS_20250725T212526",
+     "ndvi_plant": 0.1342,
+     "ndvi_control": 0.1626,
+     "bsi_plant": 0.2106,
+     "bsi_control": 0.2451
+    },
+    {
+     "date": "2025-09-20",
+     "item": "S2B_MSIL2A_20250920T184959_R113_T10TGS_20250920T224559",
+     "ndvi_plant": 0.1398,
+     "ndvi_control": 0.1634,
+     "bsi_plant": 0.2116,
+     "bsi_control": 0.2358
+    },
+    {
+     "date": "2025-10-15",
+     "item": "S2C_MSIL2A_20251015T185401_R113_T10TGS_20251015T221616",
+     "ndvi_plant": 0.1454,
+     "ndvi_control": 0.1616,
+     "bsi_plant": 0.2089,
+     "bsi_control": 0.2321
+    },
+    {
+     "date": "2026-05-03",
+     "item": "S2C_MSIL2A_20260503T184921_R113_T10TGS_20260503T223413",
+     "ndvi_plant": 0.3723,
+     "ndvi_control": 0.3597,
+     "bsi_plant": 0.1352,
+     "bsi_control": 0.1362
+    },
+    {
+     "date": "2026-07-30",
+     "item": "S2B_MSIL2A_20260730T185919_R013_T10TGS_20260730T224433",
+     "ndvi_plant": 0.1445,
+     "ndvi_control": 0.1382,
+     "bsi_plant": 0.2512,
+     "bsi_control": 0.2353
+    },
+    {
+     "date": "2026-09-20",
+     "item": "S2C_MSIL2A_20260920T185051_R113_T10TGS_20260920T231911",
+     "ndvi_plant": 0.156,
+     "ndvi_control": 0.1539,
+     "bsi_plant": 0.2359,
+     "bsi_control": 0.2444
+    },
+    {
+     "date": "2026-10-03",
+     "item": "S2C_MSIL2A_20261003T190231_R013_T10TGS_20261003T215448",
+     "ndvi_plant": 0.1569,
+     "ndvi_control": 0.1578,
+     "bsi_plant": 0.2367,
+     "bsi_control": 0.2408
+    }
+   ]
+  }
+ },
+ "runs": [
+  {
+   "computation": "wa-gs-construction-pre04",
+   "status": "Succeeded",
+   "result_item": "geostats-085cd0c3-4c1a-43ac-a767-39c191bbd85b",
+   "items": "48"
+  },
+  {
+   "computation": "wa-gs-construction-post04",
+   "status": "Succeeded",
+   "result_item": "geostats-1220291c-689d-4a09-9e43-304a08fcf868",
+   "items": "120"
+  }
+ ]
+}
