@@ -9,6 +9,7 @@ End-to-end workflows that combine Planetary Computer Pro with Azure AI models fo
 | Application | Description |
 |-------------|-------------|
 | [**Aurora Hurricane Forecast & Infrastructure Impact**](applications/storm_impact_assessment/) | Hurricane path prediction using the Aurora AI weather model with power infrastructure impact analysis. Combines ECMWF weather data via Planetary Computer Pro, Aurora inference on Microsoft Foundry, and OpenStreetMap infrastructure data — all visualized through interactive maps and ingested into GeoCatalog. |
+| [**Solar Plant Monitoring with AI**](applications/solar_plant_monitoring/) | Energy-sector demo on Lund Hill Solar (150 MW, Washington). AI Workflow (preview) runs the MARS and EO-OS Foundry models on NAIP aerial imagery before and after construction, and GeoStats (preview) tracks vegetation inside the plant versus its surroundings on Sentinel-2 (2020–2026). Includes a local web app, sample results and a GitHub Copilot prompt to reproduce it. |
 
 ## Contributing
 

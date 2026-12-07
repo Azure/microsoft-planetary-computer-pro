@@ -1,0 +1,237 @@
+{
+ "built_at": "2026-11-25 14:45 UTC",
+ "geocatalog": "sample",
+ "catalog_url": "https://<your-geocatalog>.<id>.<region>.geocatalog.spatio.azure.com",
+ "explorer_url": "https://explorer.geocatalog.spatio.azure.com/",
+ "context": {
+  "power_lines": 25,
+  "wind_turbines": 437,
+  "plants": 1
+ },
+ "detections": {
+  "mars": {
+   "Building": {
+    "2021": 149,
+    "2023": 249
+   },
+   "Road": {
+    "2021": 663,
+    "2023": 1083
+   }
+  },
+  "eo-os": {
+   "Expressway-toll-station": {
+    "2021": 1,
+    "2023": 0
+   },
+   "airplane": {
+    "2021": 1,
+    "2023": 0
+   },
+   "airport": {
+    "2021": 5,
+    "2023": 4
+   },
+   "basketballcourt": {
+    "2021": 1,
+    "2023": 0
+   },
+   "bridge": {
+    "2021": 3,
+    "2023": 1
+   },
+   "overpass": {
+    "2021": 1,
+    "2023": 0
+   },
+   "stadium": {
+    "2021": 0,
+    "2023": 7
+   },
+   "storagetank": {
+    "2021": 0,
+    "2023": 2
+   },
+   "trainstation": {
+    "2021": 1,
+    "2023": 56
+   },
+   "vehicle": {
+    "2021": 28,
+    "2023": 1
+   },
+   "windmill": {
+    "2021": 16,
+    "2023": 8
+   }
+  }
+ },
+ "detection_cells": {
+  "mars": {
+   "2021": 29,
+   "2023": 28
+  },
+  "eo-os": {
+   "2021": 20,
+   "2023": 24
+  }
+ },
+ "runs": [
+  {
+   "workflow": "wa-energy-lund-hill-eo-os-2021",
+   "model": "microsoft/eo-os-object-detection",
+   "year": "2021",
+   "run_id": "47e4960a-c140-49ac-9388-4ed11f83fd42",
+   "status": "Succeeded",
+   "started": "2026-11-20T14:35:13.5703077Z",
+   "finished": "2026-11-20T14:40:31.55501+00:00",
+   "minutes": 5.3,
+   "endpoint": "eo-os-endpoint",
+   "hyperparameters": {
+    "threshold": 0.5
+   },
+   "output_collection": "wa-energy-lund-hill-eo-os"
+  },
+  {
+   "workflow": "wa-energy-lund-hill-eo-os-2023",
+   "model": "microsoft/eo-os-object-detection",
+   "year": "2023",
+   "run_id": "bb4be807-b974-47c5-9625-95f0e06f64cc",
+   "status": "Succeeded",
+   "started": "2026-11-20T14:35:14.4500271Z",
+   "finished": "2026-11-20T14:40:45.455903+00:00",
+   "minutes": 5.5,
+   "endpoint": "eo-os-endpoint",
+   "hyperparameters": {
+    "threshold": 0.5
+   },
+   "output_collection": "wa-energy-lund-hill-eo-os"
+  },
+  {
+   "workflow": "wa-energy-lund-hill-mars-2021",
+   "model": "microsoft/mars-map-autoregressive",
+   "year": "2021",
+   "run_id": "bc5df58e-0b6e-4b90-90ba-fa7958b56124",
+   "status": "Succeeded",
+   "started": "2026-11-20T14:35:30.783989Z",
+   "finished": "2026-11-20T14:46:27.068062+00:00",
+   "minutes": 10.9,
+   "endpoint": "mars-endpoint",
+   "hyperparameters": {
+    "categories": [
+     "Building",
+     "Road"
+    ]
+   },
+   "output_collection": "wa-energy-lund-hill-mars"
+  },
+  {
+   "workflow": "wa-energy-lund-hill-mars-2023",
+   "model": "microsoft/mars-map-autoregressive",
+   "year": "2023",
+   "run_id": "ab9fa14d-1575-4f5b-87f0-650e37f75fb4",
+   "status": "Succeeded",
+   "started": "2026-11-20T14:35:31.1489013Z",
+   "finished": "2026-11-20T14:46:23.959859+00:00",
+   "minutes": 10.9,
+   "endpoint": "mars-endpoint",
+   "hyperparameters": {
+    "categories": [
+     "Building",
+     "Road"
+    ]
+   },
+   "output_collection": "wa-energy-lund-hill-mars"
+  }
+ ],
+ "naip": [
+  {
+   "id": "wa_m_4512006_se_10_060_20210709",
+   "date": "2021-07-09",
+   "gsd": 0.6,
+   "bbox": [
+    -120.318163,
+    45.871638,
+    -120.24424,
+    45.940855
+   ]
+  },
+  {
+   "id": "wa_m_4512007_sw_10_060_20210709",
+   "date": "2021-07-09",
+   "gsd": 0.6,
+   "bbox": [
+    -120.25577,
+    45.871627,
+    -120.181697,
+    45.940881
+   ]
+  },
+  {
+   "id": "wa_m_4512014_ne_10_060_20210709",
+   "date": "2021-07-09",
+   "gsd": 0.6,
+   "bbox": [
+    -120.318154,
+    45.809153,
+    -120.24424,
+    45.878371
+   ]
+  },
+  {
+   "id": "wa_m_4512015_nw_10_060_20210709",
+   "date": "2021-07-09",
+   "gsd": 0.6,
+   "bbox": [
+    -120.255756,
+    45.809088,
+    -120.18169,
+    45.878397
+   ]
+  },
+  {
+   "id": "wa_m_4512006_se_10_060_20230713_20230912",
+   "date": "2023-07-13",
+   "gsd": 0.6,
+   "bbox": [
+    -120.318163,
+    45.871638,
+    -120.24424,
+    45.940855
+   ]
+  },
+  {
+   "id": "wa_m_4512007_sw_10_060_20230713_20230912",
+   "date": "2023-07-13",
+   "gsd": 0.6,
+   "bbox": [
+    -120.25577,
+    45.871627,
+    -120.181697,
+    45.940881
+   ]
+  },
+  {
+   "id": "wa_m_4512014_ne_10_060_20230713_20230912",
+   "date": "2023-07-13",
+   "gsd": 0.6,
+   "bbox": [
+    -120.318154,
+    45.809153,
+    -120.24424,
+    45.878371
+   ]
+  },
+  {
+   "id": "wa_m_4512015_nw_10_060_20230713_20230912",
+   "date": "2023-07-13",
+   "gsd": 0.6,
+   "bbox": [
+    -120.255756,
+    45.809088,
+    -120.18169,
+    45.878397
+   ]
+  }
+ ]
+}

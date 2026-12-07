@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solar plant monitoring with AI – Lund Hill, Washington · Microsoft Planetary Computer Pro</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="/static/style.css?v=5">
+</head>
+<body>
+<header>
+  <div class="title">
+    <h1>Solar plant monitoring with AI – Lund Hill Solar, Washington</h1>
+    <p>What did the new 150 MW plant change on the ground? AI Workflow on aerial imagery, 2021 vs 2023 · Microsoft Planetary Computer Pro demo</p>
+  </div>
+  <div class="badges"><a id="catalog-badge" class="badge badge-link" href="https://explorer.geocatalog.spatio.azure.com/" target="_blank" rel="noopener" title="Open the MPC Pro Explorer for this GeoCatalog">GeoCatalog ↗</a><span class="badge preview">AI Workflow (preview)</span></div>
+</header>
+
+<main>
+  <section id="map-wrap">
+    <div id="map-before" class="map"></div>
+    <div id="map-after" class="map"></div>
+    <div id="swipe"><div class="handle">⟷</div></div>
+    <div class="date-tag left" id="tag-before"></div>
+    <div class="date-tag right" id="tag-after"></div>
+
+    <div id="layers" class="card">
+      <h3>Layers</h3>
+      <label>Left (before) <select id="sel-before"></select></label>
+      <label>Right (after) <select id="sel-after"></select></label>
+      <label>NAIP rendering
+        <select id="sel-render">
+          <option value="true-color" selected>True color</option>
+          <option value="color-infrared">Color infrared (vegetation red)</option>
+        </select>
+      </label>
+      <label class="chk"><input type="checkbox" id="chk-naip" checked> NAIP aerial imagery (0.6 m)</label>
+      <label class="chk"><input type="checkbox" id="chk-mars-b" checked> MARS – buildings</label>
+      <label class="chk"><input type="checkbox" id="chk-mars-r" checked> MARS – roads</label>
+      <label class="chk"><input type="checkbox" id="chk-eoos" checked> EO-OS – objects</label>
+      <label class="chk"><input type="checkbox" id="chk-lines" checked> Power lines</label>
+      <label class="chk"><input type="checkbox" id="chk-turbines" checked> Wind turbines</label>
+      <label class="chk"><input type="checkbox" id="chk-plant" checked> Lund Hill Solar footprint</label>
+      <label class="chk"><input type="checkbox" id="chk-gszones"> Vegetation zones (plant, surrounding area)</label>
+      <label>Basemap
+        <select id="sel-base"><option value="osm">OpenStreetMap</option><option value="sat">Esri World Imagery</option></select>
+      </label>
+      <div class="btnrow"><button id="btn-site">Back to Lund Hill</button></div>
+      <div class="legend" id="legend"></div>
+    </div>
+  </section>
+
+  <aside id="side">
+    <nav id="tabs">
+      <button data-tab="kpi" class="active">Key figures</button>
+      <button data-tab="ai">AI detections</button>
+      <button data-tab="geostats">Vegetation management</button>
+      <button data-tab="sources">Data sources</button>
+      <button data-tab="features">MPC Pro features used</button>
+      <button data-tab="why">Why MPC Pro?</button>
+    </nav>
+
+    <div class="tab active" id="tab-kpi">
+      <div class="kpis" id="kpis"></div>
+      <h3>What the AI found at Lund Hill, 2021 → 2023 <span class="gs">AI Workflow</span></h3>
+      <canvas id="chart-ai" height="190"></canvas>
+      <p class="note">Unique detections over the Lund Hill Solar footprint (11.5 km²). The 150 MW plant came online in October 2022, between the two NAIP flights.</p>
+      <p class="note" id="method-note"></p>
+    </div>
+
+    <div class="tab" id="tab-ai">
+      <p class="note">Two Microsoft Foundry models were run by <b>AI Workflow</b> in the GeoCatalog on the 2021 and 2023 NAIP images. Each run published its results as STAC items (one per 1 km grid cell), with an overlay image and GeoParquet detections.</p>
+      <div class="warn">Neither model was trained for solar panels. EO-OS has no "solar panel" class, so the new arrays come back as <b>trainstation (= solar field)</b> and <b>stadium (= solar field)</b>; MARS draws access tracks between panel rows as roads. The change is unmistakable, but the counts are not an inventory of panels: a model fine-tuned on solar arrays would be the next step.</div>
+      <h3>MARS – buildings and roads</h3>
+      <table class="tbl" id="tbl-mars"></table>
+      <h3>EO-OS – objects (confidence ≥ 0.5)</h3>
+      <table class="tbl" id="tbl-eoos"></table>
+      <h3>Workflow runs</h3>
+      <table class="tbl" id="tbl-runs"></table>
+    </div>
+
+    <div class="tab" id="tab-geostats">
+      <p class="note"><b>Why it matters:</b> grass and weeds grow back between and under the panel rows. They shade the panels, become a fire risk when they dry out in summer, and have to be mowed or grazed. <b>GeoStats</b> measures how green the vegetation is inside the plant, compared with the <b>surrounding area</b> (300–1,000 m around the plant, same weather, no panels), directly in the GeoCatalog.</p>
+      <h3>Spring vegetation peak – Lund Hill Solar <span class="gs">Computed by GeoStats</span></h3>
+      <canvas id="chart-veg-peak" height="200"></canvas>
+      <p class="note">Highest mean NDVI (vegetation index) between April and June of each year, from Sentinel-2. 2022 (lighter orange) is the construction year; the plant came online in October 2022.</p>
+      <table class="tbl" id="tbl-veg"></table>
+      <div class="warn"><b>How to read it:</b> in 2022, during construction, the site was much less green than its surroundings (disturbed soil). From 2023 the vegetation inside the plant grows back close to the level outside (2023 and 2025 almost equal, 2024 lower): the panels don't stop it, so it has to be managed. 2026 is the greenest spring of the series, inside and outside.<br><b>Limits:</b> this is an indicator, not a field check (we have no record of when the site was mowed). At 10 m a pixel mixes panels and grass, so the absolute values underestimate the vegetation; the year-to-year comparison is what matters. The demo uses 4 scenes per year; Sentinel-2 passes every 5 days, so an operator could compute this for every plant after each clear pass.</div>
+      <h3>All scenes, 2020–2026 <span class="gs">Computed by GeoStats</span></h3>
+      <canvas id="chart-veg-all" height="170"></canvas>
+      <h3>GeoStats runs</h3>
+      <table class="tbl" id="tbl-gs-runs"></table>
+      <p class="note">The runs computed the statistics for three plants (Lund Hill, Goose Prairie, Ostrea); the demo shows Lund Hill only, the only one with several years of operation and a comparable surrounding area.</p>
+    </div>
+
+    <div class="tab" id="tab-sources">
+      <p class="note">What the demo uses and why. The <b>main demo</b> is AI Workflow on NAIP aerial imagery; Sentinel-2 is used only by the <i>Vegetation management</i> tab; OpenStreetMap and the basemaps are context.</p>
+      <div id="sources"></div>
+    </div>
+
+    <div class="tab" id="tab-features">
+      <p class="note">Microsoft Planetary Computer Pro features used, with evidence checked live in the GeoCatalog.</p>
+      <table class="tbl" id="tbl-features"></table>
+      <h3>Live evidence <button id="btn-evidence" class="small">Refresh</button></h3>
+      <pre id="evidence">Loading…</pre>
+      <h3>Live STAC search <button id="btn-search" class="small">Search the current map view</button></h3>
+      <pre id="search">Searches the three demo collections for items intersecting the map view.</pre>
+      <p class="note preview-note">Preview features are subject to the Supplemental Terms of Use for Microsoft Azure Previews.</p>
+    </div>
+
+    <div class="tab" id="tab-why">
+      <ul class="why">
+        <li><b>Imagery and AI results in one catalog.</b> Public imagery, your own asset data and AI results live together in a private STAC catalog in your Azure tenant, secured by Microsoft Entra ID.</li>
+        <li><b>AI on your imagery with a few API calls.</b> AI Workflow selects the images, tiles them, calls the model, merges the results and publishes them as STAC – no inference pipeline to build or operate.</li>
+        <li><b>Bring your own model endpoint.</b> Models are deployed from Microsoft Foundry in your subscription; you control the GPUs, the region and the cost.</li>
+        <li><b>Repeatable.</b> The same saved workflow runs on next year's imagery, or on every plant in your portfolio, with one call.</li>
+        <li><b>Open standards.</b> STAC, COG and GeoParquet: results open directly in QGIS, ArcGIS, Python or a web map.</li>
+        <li><b>From the Planetary Computer to production.</b> Petabytes of open data (NAIP, Sentinel, Landsat, DEMs, land cover) next to your private data, with Private Link and managed identities for enterprise deployment.</li>
+      </ul>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  NAIP: USDA FPAC (public domain) via Microsoft Planetary Computer · AI: MARS and EO-OS (Microsoft Foundry) · Vegetation management: Copernicus Sentinel-2 · © OpenStreetMap contributors (ODbL) ·
+  <a href="#" data-goto="sources">All sources</a>
+</footer>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="/static/app.js?v=6"></script>
+</body>
+</html>
